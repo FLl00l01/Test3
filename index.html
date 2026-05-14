@@ -1,0 +1,868 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PlatformaLP Section Export</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      .swiper-wrapper {
+        transition-timing-function: linear !important;
+      }
+      .partners-swiper-main .swiper-wrapper,
+      .partners-swiper-text .swiper-wrapper {
+        display: flex !important;
+        flex-direction: row !important;
+        flex-wrap: nowrap !important;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="header">
+      <div class="container">
+        <div class="header-inner">
+          <div class="header-logo-col">
+            <img
+              src="https://f1.lpcdn.site/6b1263b33d5773c5820a1ed144f684aa/1ea6239ff94347f869b9c49468e4ecbd.png"
+              alt="Logo"
+              class="logo-icon"
+            />
+            <span class="logo-text"><strong>ЛНК-Лаборатория</strong></span>
+          </div>
+          
+          <button class="burger-btn" id="burger-btn" aria-label="Открыть меню">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+
+          <div class="mobile-overlay" id="mobile-overlay"></div>
+
+          <div class="header-nav-wrapper" id="header-nav-wrapper">
+            <button class="close-btn" id="close-btn" aria-label="Закрыть меню">&times;</button>
+            <nav class="header-menu-col">
+              <ul class="header-menu">
+                <li><a href="#нашиуслуги">Наши услуги</a></li>
+                <li><a href="#окомпании">О компании</a></li>
+                <li><a href="#какмыработаем">Как мы работаем</a></li>
+                <li><a href="#контакты">Контакты</a></li>
+              </ul>
+            </nav>
+            <div class="header-button-col">
+              <button class="header-button" onclick="handleHeaderButtonClick()">
+                Заказать обратный звонок
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+    <section class="section-clear" id="particles-js">
+      <div class="container">
+        <div class="widget-text widget-1" style="margin-bottom: 20px">
+          <p style="text-align: center">
+            <span style="font-size: clamp(24px, 5vw, 40px)">
+              <strong>Проведение неразрушающего контроля</strong><br />
+              <strong>с выездом по всей России</strong>
+            </span>
+          </p>
+        </div>
+        <div class="widget-text widget-2" style="margin-bottom: 40px">
+          <p style="text-align: center">
+            <span style="font-size: clamp(18px, 3vw, 24px)">
+              Осуществляем качественный контроль в короткие сроки
+            </span>
+          </p>
+        </div>
+        <div class="widget-button-container">
+          <button class="widget-button" onclick="handleButtonClick()">
+            Получить прайс-лист
+          </button>
+        </div>
+      </div>
+    </section>
+    <section class="section-services" id="нашиуслуги">
+      <div class="container">
+        <div class="widget-text">
+          <p style="text-align: center">
+            <span style="font-size: clamp(22px, 4vw, 36px); font-weight: 700"
+              >Наши услуги по неразрушающему контролю</span
+            >
+          </p>
+        </div>
+        <div class="swiper services-swiper">
+          <div class="swiper-wrapper services-grid-combined">
+            <div class="swiper-slide service-col" style="background-image: url('sec2/1.png'); background-size: cover; background-position: center; border-radius: 10px; position: relative; padding: 20px; overflow: hidden; color: #ffffff;">
+              <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background-color: rgba(0, 0, 0, 0.6); z-index: 1;"></div>
+              <div class="widget-text" style="position: relative; z-index: 2;">
+                <p style="text-align: center">
+                  <span style="font-size: clamp(16px, 2.5vw, 20px)"
+                    >Радиографический</span
+                  ><br /><span style="font-size: clamp(16px, 2.5vw, 20px)"
+                    >контроль</span
+                  >
+                </p>
+              </div>
+              <div class="widget-button-container" style="position: relative; z-index: 2;">
+                <button
+                  class="widget-button service-btn"
+                  onclick="handleServiceClick()"
+                >
+                  Заказать
+                </button>
+              </div>
+            </div>
+            <div class="swiper-slide service-col" style="background-image: url('sec2/2.png'); background-size: cover; background-position: center; border-radius: 10px; position: relative; padding: 20px; overflow: hidden; color: #ffffff;">
+              <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background-color: rgba(0, 0, 0, 0.6); z-index: 1;"></div>
+              <div class="widget-text" style="position: relative; z-index: 2;">
+                <p style="text-align: center">
+                  <span style="font-size: clamp(16px, 2.5vw, 20px)"
+                    >Ультразвуковой</span
+                  ><br /><span style="font-size: clamp(16px, 2.5vw, 20px)"
+                    >контроль</span
+                  >
+                </p>
+              </div>
+              <div class="widget-button-container" style="position: relative; z-index: 2;">
+                <button
+                  class="widget-button service-btn"
+                  onclick="handleServiceClick()"
+                >
+                  Заказать
+                </button>
+              </div>
+            </div>
+            <div class="swiper-slide service-col" style="background-image: url('sec2/3.png'); background-size: cover; background-position: center; border-radius: 10px; position: relative; padding: 20px; overflow: hidden; color: #ffffff;">
+              <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background-color: rgba(0, 0, 0, 0.6); z-index: 1;"></div>
+              <div class="widget-text" style="position: relative; z-index: 2;">
+                <p style="text-align: center">
+                  <span style="font-size: clamp(16px, 2.5vw, 20px)"
+                    >Визуальный измерительный контроль</span
+                  >
+                </p>
+              </div>
+              <div class="widget-button-container" style="position: relative; z-index: 2;">
+                <button
+                  class="widget-button service-btn"
+                  onclick="handleServiceClick()"
+                >
+                  Заказать
+                </button>
+              </div>
+            </div>
+            <div class="swiper-slide service-col" style="background-image: url('sec2/4.png'); background-size: cover; background-position: center; border-radius: 10px; position: relative; padding: 20px; overflow: hidden; color: #ffffff;">
+              <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background-color: rgba(0, 0, 0, 0.6); z-index: 1;"></div>
+              <div class="widget-text" style="position: relative; z-index: 2;">
+                <p style="text-align: center">
+                  <span style="font-size: clamp(16px, 2.5vw, 20px)"
+                    >Ультразвуковая толщинометрия</span
+                  >
+                </p>
+              </div>
+              <div class="widget-button-container" style="position: relative; z-index: 2;">
+                <button
+                  class="widget-button service-btn"
+                  onclick="handleServiceClick()"
+                >
+                  Заказать
+                </button>
+              </div>
+            </div>
+            <div class="swiper-slide service-col" style="background-image: url('sec2/5.png'); background-size: cover; background-position: center; border-radius: 10px; position: relative; padding: 20px; overflow: hidden; color: #ffffff;">
+              <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background-color: rgba(0, 0, 0, 0.6); z-index: 1;"></div>
+              <div class="widget-text" style="position: relative; z-index: 2;">
+                <p style="text-align: center">
+                  <span style="font-size: clamp(16px, 2.5vw, 20px)"
+                    >Капиллярный</span
+                  ><br /><span style="font-size: clamp(16px, 2.5vw, 20px)"
+                    >контроль</span
+                  >
+                </p>
+              </div>
+              <div class="widget-button-container" style="position: relative; z-index: 2;">
+                <button
+                  class="widget-button service-btn"
+                  onclick="handleServiceClick()"
+                >
+                  Заказать
+                </button>
+              </div>
+            </div>
+            <div class="swiper-slide service-col" style="background-image: url('sec2/6.png'); background-size: cover; background-position: center; border-radius: 10px; position: relative; padding: 20px; overflow: hidden; color: #ffffff;">
+              <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background-color: rgba(0, 0, 0, 0.6); z-index: 1;"></div>
+              <div class="widget-text" style="position: relative; z-index: 2;">
+                <p style="text-align: center">
+                  <span style="font-size: clamp(16px, 2.5vw, 20px)"
+                    >Магнитный</span
+                  ><br /><span style="font-size: clamp(16px, 2.5vw, 20px)"
+                    >контроль</span
+                  >
+                </p>
+              </div>
+              <div class="widget-button-container" style="position: relative; z-index: 2;">
+                <button
+                  class="widget-button service-btn"
+                  onclick="handleServiceClick()"
+                >
+                  Заказать
+                </button>
+              </div>
+            </div>
+            <div class="swiper-slide service-col" style="background-image: url('sec2/7.png'); background-size: cover; background-position: center; border-radius: 10px; position: relative; padding: 20px; overflow: hidden; color: #ffffff;">
+              <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background-color: rgba(0, 0, 0, 0.6); z-index: 1;"></div>
+              <div class="widget-text" style="position: relative; z-index: 2;">
+                <p style="text-align: center">
+                  <span style="font-size: clamp(16px, 2.5vw, 20px)"
+                    >Ваккумирование</span
+                  >
+                </p>
+              </div>
+              <div class="widget-button-container" style="position: relative; z-index: 2;">
+                <button
+                  class="widget-button service-btn"
+                  onclick="handleServiceClick()"
+                >
+                  Заказать
+                </button>
+              </div>
+            </div>
+            <div class="swiper-slide service-col" style="background-image: url('sec2/8.png'); background-size: cover; background-position: center; border-radius: 10px; position: relative; padding: 20px; overflow: hidden; color: #ffffff;">
+              <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background-color: rgba(0, 0, 0, 0.6); z-index: 1;"></div>
+              <div class="widget-text" style="position: relative; z-index: 2;">
+                <p style="text-align: center">
+                  <span style="font-size: clamp(16px, 2.5vw, 20px)">Проба</span
+                  ><br /><span style="font-size: clamp(16px, 2.5vw, 20px)"
+                    >керосин-мел</span
+                  >
+                </p>
+              </div>
+              <div class="widget-button-container" style="position: relative; z-index: 2;">
+                <button
+                  class="widget-button service-btn"
+                  onclick="handleServiceClick()"
+                >
+                  Заказать
+                </button>
+              </div>
+            </div>
+            <div class="swiper-slide service-col" style="background-image: url('sec2/term.jpg'); background-size: cover; background-position: center; border-radius: 10px; position: relative; padding: 20px; overflow: hidden; color: #ffffff;">
+              <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background-color: rgba(0, 0, 0, 0.6); z-index: 1;"></div>
+              <div class="widget-text" style="position: relative; z-index: 2;">
+                <p style="text-align: center">
+                  <span style="font-size: clamp(16px, 2.5vw, 20px)"
+                    >Термообработка</span
+                  >
+                </p>
+              </div>
+              <div class="widget-button-container" style="position: relative; z-index: 2;">
+                <button
+                  class="widget-button service-btn"
+                  onclick="handleServiceClick()"
+                >
+                  Заказать
+                </button>
+              </div>
+            </div>
+          </div>
+          <!-- Pagination -->
+          <div class="swiper-pagination services-pagination"></div>
+        </div>
+      </div>
+    </section>
+    <section class="section-advantages" id="окомпании">
+      <div class="container">
+        <div class="widget-text">
+          <h2 class="advantages-title">Наши преимущества</h2>
+        </div>
+        <div class="advantages-grid">
+          <div class="advantage-card">
+            <img
+              src="images/15f99a86cb8d9b21e9f85fe24b01c226.png"
+              alt="Icon"
+              class="advantage-icon"
+            />
+            <h3 class="advantage-subtitle">
+              Высокая квалификация<br />специалистов
+            </h3>
+            <p class="advantage-desc">
+              В нашем штате есть сотрудники II и III уровня, сотрудники имеющие
+              опыт проведения неразрушающего контроля при монтаже трубопроводов
+              на нефтеперерабатывающих заводах, химических производствах,
+              атомных электростанциях, ГРЭС, магистральных газопроводах и т.д.
+            </p>
+          </div>
+          <div class="advantage-card">
+            <img
+              src="images/7d51df7d46868ef41593b52f038c8785.png"
+              alt="Icon"
+              class="advantage-icon"
+            />
+            <h3 class="advantage-subtitle">
+              Организация лаборатории на<br />территории заказчика
+            </h3>
+            <p class="advantage-desc">
+              Организация лаборатории на Вашей территории: возможность работы в
+              дневное и ночное время, ежедневная выдача результатов
+            </p>
+          </div>
+          <div class="advantage-card">
+            <img
+              src="images/8c0782c926ba61cbaffb1c771c46447b.png"
+              alt="Icon"
+              class="advantage-icon"
+            />
+            <h3 class="advantage-subtitle">
+              Проверенная репутация,<br />на рынке более 10 лет
+            </h3>
+            <p class="advantage-desc">
+              Если вы хотите получить достоверные результаты контроля в короткие
+              сроки, позвоните нам или оставьте заявку на сайте
+            </p>
+          </div>
+          <div class="advantage-card">
+            <img
+              src="images/d3c35b3ba52798ba66ff19aed88028a9.png"
+              alt="Icon"
+              class="advantage-icon"
+            />
+            <h3 class="advantage-subtitle">
+              Контроль изделий<br />большой толщины
+            </h3>
+            <p class="advantage-desc">
+              Неразрушающий рентгеновский контроль толстостенных изделий из
+              стали толщиной до 50 миллиметров
+            </p>
+          </div>
+          <div class="advantage-card">
+            <img
+              src="images/d867924a32fafcb19a2b6127147f3f59.png"
+              alt="Icon"
+              class="advantage-icon"
+            />
+            <h3 class="advantage-subtitle">Работа вахтовым методом</h3>
+            <p class="advantage-desc">
+              Возможность проведения неразрушающего контроля в течение
+              длительного времени вахтовым методом
+            </p>
+          </div>
+          <div class="advantage-card">
+            <img
+              src="images/fad5ac26a3accb657822715136447d30.png"
+              alt="Icon"
+              class="advantage-icon"
+            />
+            <h3 class="advantage-subtitle">Оперативность</h3>
+            <p class="advantage-desc">
+              Выезд без опозданий и задержек, в любое удобное для вас время
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section-certificates" id="certificates">
+      <div class="container">
+        <div class="widget-text">
+          <h2 class="certificates-title">Свидетельства лаборатории</h2>
+        </div>
+        <div class="certificates-grid">
+          <div class="certificate-item">
+            <img
+              src="images/doc (1).png"
+              alt="Свидетельство 1"
+              class="certificate-img"
+            />
+          </div>
+          <div class="certificate-item">
+            <img
+              src="images/doc (2).png"
+              alt="Свидетельство 2"
+              class="certificate-img"
+            />
+          </div>
+          <div class="certificate-item">
+            <img
+              src="images/doc (3).png"
+              alt="Свидетельство 3"
+              class="certificate-img"
+            />
+          </div>
+          <div class="certificate-item">
+            <img
+              src="images/doc (4).png"
+              alt="Свидетельство 4"
+              class="certificate-img"
+            />
+          </div>
+          <div class="certificate-item">
+            <img
+              src="images/doc (5).png"
+              alt="Свидетельство 5"
+              class="certificate-img"
+            />
+          </div>
+          <div class="certificate-item">
+            <img
+              src="images/doc (6).png"
+              alt="Свидетельство 6"
+              class="certificate-img"
+            />
+          </div>
+          <div class="certificate-item">
+            <img
+              src="images/doc (7).png"
+              alt="Свидетельство 7"
+              class="certificate-img"
+            />
+          </div>
+          <div class="certificate-item">
+            <img
+              src="images/doc (8).png"
+              alt="Свидетельство 8"
+              class="certificate-img"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+    <section
+      class="section-partners"
+      id="partners"
+      style="background-color: #ffffff"
+    >
+      <div class="container">
+        <div class="widget-text">
+          <h2 class="partners-title">Наши заказчики и выполненные работы</h2>
+        </div>
+        <div class="partners-grid-container">
+            <div class="swiper partners-swiper-main" style="margin-bottom: 40px">
+              <div class="swiper-wrapper">
+                <div class="swiper-slide partner-item">
+                  <img src="https://f1.lpcdn.site/539e25fe4a575fa7c365d3ffe748b59a/90934510f1f9cce3fb321c55eca09522.png" alt="Partner" loading="lazy" decoding="async" />
+                </div>
+                <div class="swiper-slide partner-item">
+                  <img src="https://f1.lpcdn.site/539e25fe4a575fa7c365d3ffe748b59a/ed1cd60f3a57762faa6824877e3479fd.jpg" alt="Partner" loading="lazy" decoding="async" />
+                </div>
+                <div class="swiper-slide partner-item">
+                  <img src="https://f1.lpcdn.site/539e25fe4a575fa7c365d3ffe748b59a/c10d6f44b8ff57734e82f5d7b4a90910.png" alt="Partner" loading="lazy" decoding="async" />
+                </div>
+                <div class="swiper-slide partner-item">
+                  <img src="https://f1.lpcdn.site/539e25fe4a575fa7c365d3ffe748b59a/cfd0c14e6fe5dadb3d80853ecb436672.png" alt="Partner" loading="lazy" decoding="async" />
+                </div>
+                <div class="swiper-slide partner-item">
+                  <img src="https://f1.lpcdn.site/539e25fe4a575fa7c365d3ffe748b59a/094edd04c8dd51b9117b73cee3fcb98d.jpg" alt="Partner" loading="lazy" decoding="async" />
+                </div>
+                <div class="swiper-slide partner-item">
+                  <img src="https://f1.lpcdn.site/6b1263b33d5773c5820a1ed144f684aa/012a9551a5b6f3de6fc7bfb353272fc6.jpg" alt="Partner" loading="lazy" decoding="async" />
+                </div>
+                <div class="swiper-slide partner-item">
+                  <img src="https://f1.lpcdn.site/6b1263b33d5773c5820a1ed144f684aa/cd9c0bd525f5564a762dd430c8fd39d4.png" alt="Partner" loading="lazy" decoding="async" />
+                </div>
+                <div class="swiper-slide partner-item">
+                  <img src="https://f1.lpcdn.site/6b1263b33d5773c5820a1ed144f684aa/022ec747815ab131827f84b369492f4b.jpg" alt="Partner" loading="lazy" decoding="async" />
+                </div>
+                <div class="swiper-slide partner-item">
+                  <img src="https://f1.lpcdn.site/6b1263b33d5773c5820a1ed144f684aa/cceffbc3f86464850776ea36fcb4664c.jpg" alt="Partner" loading="lazy" decoding="async" />
+                </div>
+                <div class="swiper-slide partner-item">
+                  <img src="https://f1.lpcdn.site/6b1263b33d5773c5820a1ed144f684aa/9676a0e99906c732ebcc2efd276cfbdc.jpg" alt="Partner" loading="lazy" decoding="async" />
+                </div>
+                <div class="swiper-slide partner-item">
+                  <img src="https://f1.lpcdn.site/6b1263b33d5773c5820a1ed144f684aa/3f6c620ca58c25185899dd61e9117486.png" alt="Partner" loading="lazy" decoding="async" />
+                </div>
+              </div>
+            </div>
+            
+            <div class="swiper partners-swiper-text" style="margin-bottom: 20px">
+              <div class="swiper-wrapper">
+                <div class="swiper-slide partner-item-with-text">
+                  <img src="https://f1.lpcdn.site/539e25fe4a575fa7c365d3ffe748b59a/59f9fb3759ba9b7faba08b93c931f8a9.jpg" alt="Partner" loading="lazy" decoding="async" />
+                  <p class="partner-name">АО Газпромнефть-МНПЗ</p>
+                </div>
+                <div class="swiper-slide partner-item-with-text">
+                  <img src="https://f1.lpcdn.site/539e25fe4a575fa7c365d3ffe748b59a/dc5310165eec5dedfd31fba037f6250f.jpg" alt="Partner" loading="lazy" decoding="async" />
+                  <p class="partner-name">АО Газпромнефть-МНПЗ</p>
+                </div>
+                <div class="swiper-slide partner-item-with-text">
+                  <img src="https://f1.lpcdn.site/539e25fe4a575fa7c365d3ffe748b59a/df4a4a68c713d13563d6de0fb503cc76.jpg" alt="Partner" loading="lazy" decoding="async" />
+                  <p class="partner-name">Афипский НПЗ</p>
+                </div>
+                <div class="swiper-slide partner-item-with-text">
+                  <img src="https://f1.lpcdn.site/539e25fe4a575fa7c365d3ffe748b59a/ffd9805ec7fedefe6932a8873dd4b3c4.jpg" alt="Partner" loading="lazy" decoding="async" />
+                  <p class="partner-name">Таманьнефтегаз</p>
+                </div>
+              </div>
+            </div>
+        </div>
+      </div>
+    </section>
+    <section class="section-how-we-work" id="какмыработаем">
+      <div class="container">
+        <div class="widget-text">
+          <h2 class="how-we-work-title">Как мы работаем?</h2>
+        </div>
+        <div class="how-we-work-grid">
+          <div class="how-we-work-item">
+            <img
+              src="sec5/12141b0520717b707640fe1a2ee46bf0.png"
+              alt="Шаг 1"
+              class="how-we-work-icon"
+            />
+            <p class="how-we-work-text">
+              Оставьте заявку на сайте или<br />позвоните нам по телефону
+            </p>
+          </div>
+          <div class="how-we-work-item">
+            <img
+              src="sec5/2e92b14eaf413faae972e89f20a91e64.png"
+              alt="Шаг 2"
+              class="how-we-work-icon"
+            />
+            <p class="how-we-work-text">
+              Наш специалист составит<br />коммерческое предложение и<br />заключит
+              с вами договор
+            </p>
+          </div>
+          <div class="how-we-work-item">
+            <img
+              src="sec5/4c9b15c3a1c190dcaaba557b0c169d15.png"
+              alt="Шаг 3"
+              class="how-we-work-icon"
+            />
+            <p class="how-we-work-text">
+              Мы приезжаем к вам на объект и<br />выполняем неразрушающий<br />контроль
+            </p>
+          </div>
+          <div class="how-we-work-item">
+            <img
+              src="sec5/d755103073ab4d69605a99ba91b5e76f.png"
+              alt="Шаг 4"
+              class="how-we-work-icon"
+            />
+            <p class="how-we-work-text">
+              Передаем вам заключение с<br />результатами контроля
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section-contacts" id="контакты">
+      <div class="container">
+        <div class="widget-text">
+          <h2 class="contacts-title">Контакты</h2>
+        </div>
+        <div class="contacts-grid">
+          <div class="contact-col">
+            <div class="map-container">
+              <iframe
+                src="https://yandex.ru/map-widget/v1/?ll=38.962629%2C45.032993&z=16&pt=38.962629,45.032993~pm2blm"
+                width="100%"
+                height="300"
+                frameborder="0"
+                allowfullscreen="true"
+                style="position: relative"
+                loading="lazy"
+              ></iframe>
+            </div>
+            <div class="contact-info">
+              <div class="contact-item">
+                <span class="contact-icon">
+                  <svg
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"
+                    ></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                </span>
+                <p>Адрес: г. Краснодар, ул. Горького, д. 34</p>
+              </div>
+              <div class="contact-item">
+                <span class="contact-icon">
+                  <svg
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <polyline points="12 6 12 12 16 14"></polyline>
+                  </svg>
+                </span>
+                <p>Время работы: Ежедневно с 9:00 до 21:00</p>
+              </div>
+              <div class="contact-item">
+                <span class="contact-icon">
+                  <svg
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <rect
+                      x="5"
+                      y="2"
+                      width="14"
+                      height="20"
+                      rx="2"
+                      ry="2"
+                    ></rect>
+                    <line x1="12" y1="18" x2="12.01" y2="18"></line>
+                  </svg>
+                </span>
+                <p>
+                  Телефон: <a href="tel:+79189743620">+7 (918) 974-36-20</a>
+                </p>
+              </div>
+              <div class="contact-item">
+                <span class="contact-icon">
+                  <svg
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"
+                    ></path>
+                    <polyline points="22,6 12,13 2,6"></polyline>
+                  </svg>
+                </span>
+                <p>
+                  Почта:
+                  <a href="mailto:LNK-laboratoriya@ya.ru"
+                    >LNK-laboratoriya@ya.ru</a
+                  >
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="contact-col">
+            <div class="map-container">
+              <iframe
+                src="https://yandex.ru/map-widget/v1/?ll=37.906659%2C55.686746&z=16&pt=37.906659,55.686746~pm2blm"
+                width="100%"
+                height="300"
+                frameborder="0"
+                allowfullscreen="true"
+                style="position: relative"
+                loading="lazy"
+              ></iframe>
+            </div>
+            <div class="contact-info">
+              <div class="contact-item">
+                <span class="contact-icon">
+                  <svg
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"
+                    ></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                </span>
+                <p>
+                  Адрес: Московская обл., г. Люберцы, проспект Гагарина, д. 3/8
+                </p>
+              </div>
+              <div class="contact-item">
+                <span class="contact-icon">
+                  <svg
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <polyline points="12 6 12 12 16 14"></polyline>
+                  </svg>
+                </span>
+                <p>Время работы: Ежедневно с 9:00 до 21:00</p>
+              </div>
+              <div class="contact-item">
+                <span class="contact-icon">
+                  <svg
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <rect
+                      x="5"
+                      y="2"
+                      width="14"
+                      height="20"
+                      rx="2"
+                      ry="2"
+                    ></rect>
+                    <line x1="12" y1="18" x2="12.01" y2="18"></line>
+                  </svg>
+                </span>
+                <p>
+                  Телефон: <a href="tel:+79189743620">+7 (918) 974-36-20</a>
+                </p>
+              </div>
+              <div class="contact-item">
+                <span class="contact-icon">
+                  <svg
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"
+                    ></path>
+                    <polyline points="22,6 12,13 2,6"></polyline>
+                  </svg>
+                </span>
+                <p>
+                  Почта:
+                  <a href="mailto:LNK-laboratoriya@ya.ru"
+                    >LNK-laboratoriya@ya.ru</a
+                  >
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section-consultation" id="консультация">
+      <div class="container">
+        <div class="consultation-inner">
+          <div class="widget-text" style="margin-bottom: 20px">
+            <p style="text-align: center">
+              <span style="font-size: clamp(24px, 5vw, 40px)"
+                ><strong>Остались вопросы?</strong></span
+              >
+            </p>
+          </div>
+          <div class="widget-text" style="margin-bottom: 40px">
+            <p style="text-align: center">
+              <span style="font-size: clamp(18px, 3vw, 24px)"
+                >Оставьте заявку на консультацию со специалистом</span
+              >
+            </p>
+          </div>
+          <form class="consultation-form" action="#" method="POST">
+            <div class="form-group">
+              <input
+                type="text"
+                name="name"
+                placeholder="Введите имя"
+                class="form-input"
+              />
+            </div>
+            <div class="form-group">
+              <input
+                type="tel"
+                name="phone"
+                placeholder="Введите телефон"
+                required
+                class="form-input"
+              />
+            </div>
+            <div class="form-group form-submit-group">
+              <button type="submit" class="widget-button form-submit-btn">
+                Оставить заявку
+              </button>
+            </div>
+            <div class="form-privacy">
+              Нажимая кнопку, вы даете согласие на
+              <a href="#">обработку персональных данных</a>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-inner">
+          <div class="footer-col footer-col-logo">
+            <div class="footer-logo-wrap">
+              <img
+                src="https://f1.lpcdn.site/6b1263b33d5773c5820a1ed144f684aa/1ea6239ff94347f869b9c49468e4ecbd.png"
+                alt="ЛНК-Лаборатория"
+                class="footer-logo"
+              />
+              <span class="footer-logo-text"
+                ><strong>ЛНК-Лаборатория</strong></span
+              >
+            </div>
+          </div>
+          <div class="footer-col footer-col-nav">
+            <ul class="footer-nav">
+              <li><a href="#нашиуслуги">Наши услуги</a></li>
+              <li><a href="#окомпании">О компании</a></li>
+              <li><a href="#какмыработаем">Как мы работаем</a></li>
+            </ul>
+          </div>
+          <div class="footer-col footer-col-nav">
+            <ul class="footer-nav">
+              <li><a href="#контакты">Контакты</a></li>
+              <li><a href="#">Политика конфиденциальности</a></li>
+            </ul>
+          </div>
+          <div class="footer-col footer-col-contact">
+            <p class="footer-phone">
+              <a href="tel:+79189743620">+7 (918) 974-36-20</a>
+            </p>
+            <p class="footer-email">
+              <a href="mailto:LNK-laboratoriya@ya.ru">LNK-laboratoriya@ya.ru</a>
+            </p>
+          </div>
+        </div>
+        <div class="footer-copyright">
+          <p>© 2024 ЛНК-Лаборатория. Все права защищены.</p>
+        </div>
+      </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
